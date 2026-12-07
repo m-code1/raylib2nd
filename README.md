@@ -49,7 +49,7 @@ raylib2nd/
 
 
 ## Gameplay Demo
-
+just click "View raw" to see video
 [Watch the Raylib Scarfy Animation](Raylib-Scarfy-Animation.mp4)
 
 
